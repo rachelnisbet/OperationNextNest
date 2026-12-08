@@ -85,6 +85,12 @@ You might change:
 
 The goal is to move from following an existing workflow to designing and defending your own analytical approach.
 
+## What I Changed
+
+- **What I changed:** I added a `BudgetFriendly` scenario to expand the existing neighborhood scenarios and evaluate the best options using affordability as a priority.
+- **Why I made the change:** I wanted more variety in the scenarios and to account for the possibility that an ideal house may be out of reach financially.
+- **What I observed:** I was able to view the “best neighborhoods” through another lens, in addition to the existing scenarios.
+
 ## Repository Structure
 
 Work through the notebooks in order:
